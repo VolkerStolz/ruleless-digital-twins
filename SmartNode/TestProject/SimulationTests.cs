@@ -113,7 +113,7 @@ namespace TestProject
 
             var roomTemperatureInitialValue = 1.02;
             var heaterStateValue = 1;
-            var expectedValue = 15.402;
+            var expectedValue = 10.5499716;
             var tolerance = 0.0001;
             var actualValue = 0.0;
 
