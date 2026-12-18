@@ -9,13 +9,13 @@
 
 ## Building
 
-- `TestProject` (SmartNode/TestProject) needs `GitVersion=false` when building from a Git worktree.
+- `TestProject` (SmartNode/TestProject) needs `GitVersion=false` when building from a bind-mounted directory.
 
 ## Testing
 
 - All test cases are relevant for development here, except those marked with `Category=NOCI` — exclude that category when running tests (e.g., `-trait- "Category=NOCI"`).
-- Do not run any tests in parallel.
+- Do not run any tests in parallel: the FMU-extraction mechanism is not race-free.
 
 ## Version Control
 
-- Binary FMUs must never be added & committed automatically.
+- Binary FMUs must never be added & committed to git automatically.
